@@ -65,22 +65,6 @@ if (typingEl) {
     type();
 }
 
-// Animate language bars on scroll
-const langBars = document.querySelectorAll('.lang-bar-fill');
-const langObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.width = entry.target.dataset.width;
-            langObserver.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.5 });
-langBars.forEach(bar => {
-    bar.dataset.width = bar.style.width;
-    bar.style.width = '0';
-    langObserver.observe(bar);
-});
-
 // Active nav link on scroll
 const sections = document.querySelectorAll('section[id]');
 window.addEventListener('scroll', () => {
@@ -92,7 +76,7 @@ window.addEventListener('scroll', () => {
         const link = document.querySelector(`.nav-links a[href="#${id}"]`);
         if (link) {
             link.style.color = (scrollY >= top && scrollY < top + height) 
-                ? 'var(--primary)' : '';
+                ? 'var(--sea)' : '';
         }
     });
 });
