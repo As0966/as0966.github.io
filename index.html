@@ -17,12 +17,8 @@
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#publications">Publications</a></li>
-            <li><a href="#demo">Demo</a></li>
-            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Research</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#references">References</a></li>
+            <li><a href="#resume">CV</a></li>
             <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
     </div>
@@ -34,7 +30,6 @@
     <div class="hero-content">
         <div class="hero-text">
             <div class="hero-badge"><span class="dot"></span> Open to PhD positions &amp; robotics R&amp;D roles</div>
-            <p class="hero-name">Bayisa Ligaba Janka</p>
             <h1>Robotics control engineer</h1>
             <p class="subtitle">I design adaptive and fault-tolerant controllers for underwater vehicles, manipulators and haptic systems, and take them from the stability proof to ROS&nbsp;2 code. MSc researcher at İzmir Katip Çelebi University; one journal article published, one conference paper under review.</p>
             <div class="hero-buttons">
@@ -49,7 +44,6 @@
                 <div class="profile-photo">
                     <img src="my photo.jpeg" alt="Bayisa Ligaba Janka">
                 </div>
-                <h2>Bayisa Ligaba Janka</h2>
                 <p class="role">Robotics control engineer, İzmir</p>
                 <div class="profile-links">
                     <a href="https://github.com/As0966" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
@@ -96,10 +90,10 @@
                 </div>
             </div>
             <div class="skill-group">
-                <h4>Engineering</h4>
+                <h4>Hardware</h4>
                 <div class="skill-tags">
-                    <span class="skill-tag">Data Center Design</span><span class="skill-tag">Power Systems</span>
-                    <span class="skill-tag">Solar Energy</span><span class="skill-tag">System Integration</span>
+                    <span class="skill-tag">BlueROV2</span><span class="skill-tag">Pixhawk / ArduSub</span><span class="skill-tag">Jetson Orin Nano</span>
+                    <span class="skill-tag">Ping2 Sonar</span><span class="skill-tag">Touch Haptic Device</span>
                 </div>
             </div>
             <div class="skill-group">
@@ -156,45 +150,6 @@
 </section>
 
 
-<section id="demo">
-    <div class="section-header">
-        <h2>Break a thruster</h2>
-        <div class="section-line"></div>
-        <p class="section-intro">Two identical vehicles follow the same figure-eight. Turn a thruster down and watch the difference: the teal one knows which thruster is weak and moves the work to the others; the orange one does not.</p>
-    </div>
-    <div class="demo" id="thruster-demo">
-        <div class="demo-stage">
-            <canvas class="demo-world" aria-label="Top view of two vehicles following a figure-eight path inside a shaded safety envelope"></canvas>
-            <canvas class="demo-plot" aria-label="Tracking error of both vehicles against the envelope"></canvas>
-            <div class="demo-legend">
-                <div><span class="key aware"></span><b>Health-aware allocation</b><small data-stat="aware"></small></div>
-                <div><span class="key blind"></span><b>Fault-blind allocation</b><small data-stat="blind"></small></div>
-            </div>
-        </div>
-        <div class="demo-controls">
-            <div class="demo-buttons">
-                <button class="btn btn-primary" data-act="break"><i class="fas fa-bolt"></i> Break T3</button>
-                <button class="btn btn-secondary" data-act="play">Run</button>
-                <button class="btn btn-secondary" data-act="repair">Repair all</button>
-                <button class="btn btn-secondary" data-act="reset">Restart</button>
-            </div>
-            <div class="thr-map" aria-hidden="true">
-                <span class="thr-dot" style="top:8%;right:14%">T1</span>
-                <span class="thr-dot" style="top:8%;left:14%">T2</span>
-                <span class="thr-dot" style="bottom:8%;right:14%">T3</span>
-                <span class="thr-dot" style="bottom:8%;left:14%">T4</span>
-                <span class="thr-hull">front ↑</span>
-            </div>
-            <label>T1 front-right <output></output><input type="range" min="0" max="100" value="100" data-thr="0"></label>
-            <label>T2 front-left <output></output><input type="range" min="0" max="100" value="100" data-thr="1"></label>
-            <label>T3 rear-right <output></output><input type="range" min="0" max="100" value="100" data-thr="2"></label>
-            <label>T4 rear-left <output></output><input type="range" min="0" max="100" value="100" data-thr="3"></label>
-            <label>Water current <output></output><input type="range" min="0" max="30" value="10" data-current></label>
-            <p class="demo-note">A textbook model of the four horizontal thrusters of a BlueROV2-type vehicle and a PID controller. It shows the idea behind health-aware allocation. It is not my research controller.</p>
-        </div>
-    </div>
-</section>
-
 <section id="experience">
     <div class="section-header reveal">
         <h2>Professional Journey</h2>
@@ -206,7 +161,7 @@
                 <h3>Graduate Researcher</h3>
                 <p class="company">İzmir Katip Çelebi University — İzmir, Türkiye</p>
                 <p class="date"><i class="far fa-calendar"></i> Oct 2024 – Present</p>
-                <p>Research on adaptive and fault-tolerant control of underwater vehicles and haptic manipulators with Assoc. Prof. Kamil Çetin. One journal article published, one conference paper under review. Lead the control work of a student team on a two-vehicle underwater inspection project and mentor six undergraduate students.</p>
+                <p>Research on adaptive and fault-tolerant control of underwater vehicles and haptic manipulators with Assoc. Prof. Kamil Çetin. Lead the control work of a student team on a two-vehicle underwater inspection project and mentor six undergraduate students.</p>
                 <div class="tech-used">
                     <span class="tech-tag">Nonlinear Control</span><span class="tech-tag">ROS 2</span><span class="tech-tag">C++</span><span class="tech-tag">Team Lead</span><span class="tech-tag">Mentoring</span>
                 </div>
@@ -427,8 +382,8 @@
                         <table class="pub-table">
                             <thead><tr><th>Controller</th><th>RMSE (m)</th><th>ITAE</th><th>Type</th></tr></thead>
                             <tbody>
-                                <tr class="best-row"><td>🥇 Backstepping</td><td>0.0364</td><td>40.57</td><td>Nonlinear</td></tr>
-                                <tr class="best-row"><td>🥈 FL I/O</td><td>0.0278</td><td>10.76</td><td>Nonlinear</td></tr>
+                                <tr class="best-row"><td>🥇 FL I/O</td><td>0.0278</td><td>10.76</td><td>Nonlinear</td></tr>
+                                <tr class="best-row"><td>🥈 Backstepping</td><td>0.0364</td><td>40.57</td><td>Nonlinear</td></tr>
                                 <tr><td>Adaptive INN</td><td>0.0393</td><td>41.31</td><td>Neural</td></tr>
                                 <tr><td>Adapt. Backstepping</td><td>0.0681</td><td>77.02</td><td>Adaptive</td></tr>
                                 <tr><td>MRAC</td><td>0.1317</td><td>120.6</td><td>Adaptive</td></tr>
@@ -594,12 +549,6 @@
                 <p class="issuer">Huawei Technologies — Jun 2023</p>
                 <p>Enterprise storage systems certification — data center storage deployment, management, and Huawei cloud infrastructure.</p>
             </div>
-            <div class="cert-card">
-                <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
-                <h3>ALX Virtual Assistant</h3>
-                <p class="issuer">ALX Africa — Oct 2022</p>
-                <p>Remote collaboration, digital productivity tools, virtual team coordination, and workflow optimization.</p>
-            </div>
         </div>
     </div>
 </section>
@@ -607,7 +556,7 @@
 <section id="resume">
     <div class="resume-section">
         <div class="resume-info">
-            <h3><i class="fas fa-file-alt" style="color:var(--sea);margin-right:.5rem"></i> Download My Resume</h3>
+            <h3><i class="fas fa-file-alt" style="color:var(--sea);margin-right:.5rem"></i> Download my CV</h3>
             <p>Two pages, Europass format: education, publications, research projects and skills.</p>
         </div>
         <div class="resume-buttons">
@@ -619,7 +568,7 @@
 
 <section id="references">
     <div class="section-header reveal">
-        <h2>Endorsements</h2>
+        <h2>References</h2>
         <div class="section-line"></div>
     </div>
     <div class="edu-grid">
@@ -685,22 +634,9 @@
         <div class="contact-card"><i class="fab fa-orcid"></i><h3>ORCID</h3><a href="https://orcid.org/0009-0009-0510-0944" target="_blank">0009-0009-0510-0944</a></div>
         <div class="contact-card"><i class="fab fa-github"></i><h3>GitHub</h3><a href="https://github.com/As0966" target="_blank">github.com/As0966</a></div>
     </div>
-    <div class="qr-section">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://www.linkedin.com/in/bayisa-ligaba&bgcolor=ffffff&color=2563eb&margin=8" alt="QR Code — Contact Bayisa Ligaba Janka" width="140" height="140">
-        <p>Scan to connect on LinkedIn</p>
-    </div>
-    <div class="social-row">
-        <a href="https://www.linkedin.com/in/bayisa-ligaba" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/As0966" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://orcid.org/0009-0009-0510-0944" target="_blank" title="ORCID"><i class="fab fa-orcid"></i></a>
-        <a href="mailto:bayisaligaba965@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-    </div>
-    <a href="mailto:bayisaligaba965@gmail.com" class="cta-btn"><i class="fas fa-paper-plane"></i> Send Me a Message</a>
 </section>
 
 <footer><p>&copy; 2026 Bayisa Ligaba Janka. All rights reserved. | Izmir, Turkey</p></footer>
-<script src="assets/demo/sim.js"></script>
-<script src="assets/demo/demo.js"></script>
 <script src="script.js"></script>
 <script src="assets/agent/chat.js"></script>
 </body>

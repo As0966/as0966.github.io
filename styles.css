@@ -306,30 +306,6 @@ footer{color:var(--mist);text-align:center;padding:0 1.5rem 2rem;font-size:.88re
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* BREAK A THRUSTER DEMO */
-.section-intro{color:var(--slate);max-width:68ch;margin-top:1rem;font-size:1.02rem}
-.demo{display:grid;grid-template-columns:1fr 300px;gap:1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.25rem}
-.demo-stage{display:flex;flex-direction:column;gap:.75rem;min-width:0}
-.demo-world{width:100%;aspect-ratio:2/1;border:1px solid var(--line);border-radius:8px;background:#FBFCFD;display:block}
-.demo-plot{width:100%;height:150px;display:block}
-.demo-legend{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;font-size:.9rem}
-.demo-legend div{display:grid;grid-template-columns:14px 1fr;column-gap:.5rem;align-items:center}
-.demo-legend small{grid-column:2;color:var(--slate);font-size:.82rem;font-variant-numeric:tabular-nums}
-.key{width:14px;height:14px;border-radius:3px}.key.aware{background:var(--sea)}.key.blind{background:var(--buoy)}
-.demo-controls{display:flex;flex-direction:column;gap:.7rem}
-.demo-buttons{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
-.demo-buttons .btn{justify-content:center;padding:.55rem .6rem;font-size:.88rem}
-.demo-controls label{font-size:.88rem;color:var(--ink);display:grid;grid-template-columns:1fr auto;gap:.15rem .5rem}
-.demo-controls output{color:var(--slate);font-variant-numeric:tabular-nums}
-.demo-controls input[type=range]{grid-column:1/-1;accent-color:var(--sea);width:100%}
-.demo-note{font-size:.8rem;color:var(--mist);line-height:1.5}
-.thr-map{position:relative;height:120px;border:1px dashed var(--line);border-radius:10px;margin:.2rem 1.5rem}
-.thr-hull{position:absolute;inset:30% 30%;border-radius:8px;background:var(--sea-tint);color:var(--sea-dark);font-size:.75rem;display:flex;align-items:center;justify-content:center}
-.thr-dot{position:absolute;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:600;background:var(--surface);border:2px solid var(--kelp);color:var(--kelp)}
-.thr-dot[data-state=weak]{border-color:#E6A23C;color:var(--buoy)}
-.thr-dot[data-state=dead]{border-color:#C0392B;color:#C0392B;background:#FBEAEA}
-@media(max-width:1000px){.demo{grid-template-columns:1fr}.demo-legend{grid-template-columns:1fr}}
-
 /* ASK ABOUT BAYISA */
 .ask{position:fixed;right:20px;bottom:20px;z-index:1100;font-size:.92rem}
 .ask-open{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:.75rem 1.15rem;font:inherit;font-weight:500;cursor:pointer;display:flex;gap:.5rem;align-items:center;box-shadow:0 6px 20px rgba(16,42,58,.25)}
