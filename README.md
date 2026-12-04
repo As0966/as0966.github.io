@@ -30,6 +30,12 @@ Previously worked as a Telecoms Infrastructure Engineer at **Huawei Technologies
 | [AUV School: open code for the DepthLoop course](https://github.com/As0966/auv-school) | 🔄 v0.1 |
 | [Mathematical Modeling & Controller Design for a BlueROV2-Inspired 4-DOF Underwater Vehicle](https://github.com/As0966/bluerov2_control_project) | ✅ Completed |
 
+## ✨ On the site
+
+- **Break a thruster:** an interactive demo (`assets/demo/`) comparing health-aware and fault-blind thrust allocation on a textbook vehicle model.
+- **Ask about Bayisa:** a chat assistant (`assets/agent/chat.js`). It answers from `agent/knowledge.md`; to switch on the AI version, follow [`agent/SETUP.md`](agent/SETUP.md).
+- **CV:** [`Bayisa_Ligaba_Janka_CV_Europass.pdf`](Bayisa_Ligaba_Janka_CV_Europass.pdf)
+
 ## 🛠️ Tech Stack
 
 **Portfolio built with:** HTML5, CSS3, JavaScript (Vanilla)

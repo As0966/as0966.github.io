@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bayisa Ligaba Janka — Electrical Engineer & Robotics Researcher</title>
+    <title>Bayisa Ligaba Janka — Robotics Control Engineer</title>
     <meta name="description" content="Bayisa Ligaba Janka: MSc researcher in robot control at İzmir Katip Çelebi University. Fault-tolerant control of underwater vehicles, adaptive control and haptic teleoperation. Open to PhD positions and robotics R&amp;D roles.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
@@ -17,6 +17,7 @@
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#publications">Publications</a></li>
+            <li><a href="#demo">Demo</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Research</a></li>
             <li><a href="#education">Education</a></li>
@@ -34,8 +35,8 @@
         <div class="hero-text">
             <div class="hero-badge"><span class="dot"></span> Open to PhD positions &amp; robotics R&amp;D roles</div>
             <p class="hero-name">Bayisa Ligaba Janka</p>
-            <h1>Fault-tolerant control for underwater robots</h1>
-            <p class="subtitle">MSc researcher in Robot Control at İzmir Katip Çelebi University. I design fault-tolerant controllers for underwater vehicles and take them from proof to ROS 2 code: one journal article published, one conference paper under review.</p>
+            <h1>Robotics control engineer</h1>
+            <p class="subtitle">I design adaptive and fault-tolerant controllers for underwater vehicles, manipulators and haptic systems, and take them from the stability proof to ROS&nbsp;2 code. MSc researcher at İzmir Katip Çelebi University; one journal article published, one conference paper under review.</p>
             <div class="hero-buttons">
                 <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
                 <a href="#publications" class="btn btn-secondary"><i class="fas fa-book-open"></i> Publications</a>
@@ -49,7 +50,7 @@
                     <img src="my photo.jpeg" alt="Bayisa Ligaba Janka">
                 </div>
                 <h2>Bayisa Ligaba Janka</h2>
-                <p class="role">Control systems researcher, İzmir</p>
+                <p class="role">Robotics control engineer, İzmir</p>
                 <div class="profile-links">
                     <a href="https://github.com/As0966" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/bayisa-ligaba" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
@@ -73,10 +74,10 @@
     </div>
     <div class="about-grid">
         <div class="about-text reveal">
-            <p>As an Electrical and Electronics Engineer currently pursuing a Master's degree in Robot Control at Izmir Katip Celebi University, I bring a strong analytical mindset and passion for innovation. My research centers on designing and implementing advanced nonlinear control systems for autonomous underwater vehicles (AUVs), with a focus on adaptive backstepping and intelligent neural network controllers.</p>
+            <p>I am a robotics control engineer and an MSc researcher in Robot Control at İzmir Katip Çelebi University. I design nonlinear and adaptive controllers, prove they are stable, and build them into ROS&nbsp;2 software. Most of my work is on underwater vehicles that must keep working when a thruster fails; I have also worked on haptic manipulators and a robot arm for underwater intervention.</p>
             <p>My professional journey spans data center infrastructure engineering at Huawei Technologies and industrial automation at East African Bottling. These experiences have shaped my ability to tackle complex engineering challenges — from enterprise-grade server deployments to designing innovative wastewater treatment systems.</p>
             <p>My first journal article, on adaptive parameter identification for a haptic manipulator, was published in the <em>Konya Journal of Engineering Sciences</em> in December 2026, and a paper on fault-tolerant underwater vehicle control is under review at ECC 2027. I also lead a student team building a two-vehicle underwater inspection system, and I write open course code for underwater robotics.</p>
-            <p>I am looking for a <strong>PhD position</strong> or a <strong>robotics R&amp;D role</strong> in marine robotics, control or autonomy. I work in English and Turkish, and in MATLAB/Simulink, C++, Python, ROS 2 and Gazebo.</p>
+            <p>I am looking for a <strong>PhD position</strong> or a <strong>robotics R&amp;D role</strong> in robot control, autonomy or marine robotics. I work in English and Turkish, and in MATLAB/Simulink, C++, Python, ROS 2 and Gazebo.</p>
         </div>
         <div class="skills-panel reveal">
             <h3>Core Competencies</h3>
@@ -154,6 +155,45 @@
     </div>
 </section>
 
+
+<section id="demo">
+    <div class="section-header">
+        <h2>Break a thruster</h2>
+        <div class="section-line"></div>
+        <p class="section-intro">Two identical vehicles follow the same figure-eight. Turn a thruster down and watch the difference: the teal one knows which thruster is weak and moves the work to the others; the orange one does not.</p>
+    </div>
+    <div class="demo" id="thruster-demo">
+        <div class="demo-stage">
+            <canvas class="demo-world" aria-label="Top view of two vehicles following a figure-eight path inside a shaded safety envelope"></canvas>
+            <canvas class="demo-plot" aria-label="Tracking error of both vehicles against the envelope"></canvas>
+            <div class="demo-legend">
+                <div><span class="key aware"></span><b>Health-aware allocation</b><small data-stat="aware"></small></div>
+                <div><span class="key blind"></span><b>Fault-blind allocation</b><small data-stat="blind"></small></div>
+            </div>
+        </div>
+        <div class="demo-controls">
+            <div class="demo-buttons">
+                <button class="btn btn-primary" data-act="break"><i class="fas fa-bolt"></i> Break T3</button>
+                <button class="btn btn-secondary" data-act="play">Run</button>
+                <button class="btn btn-secondary" data-act="repair">Repair all</button>
+                <button class="btn btn-secondary" data-act="reset">Restart</button>
+            </div>
+            <div class="thr-map" aria-hidden="true">
+                <span class="thr-dot" style="top:8%;right:14%">T1</span>
+                <span class="thr-dot" style="top:8%;left:14%">T2</span>
+                <span class="thr-dot" style="bottom:8%;right:14%">T3</span>
+                <span class="thr-dot" style="bottom:8%;left:14%">T4</span>
+                <span class="thr-hull">front ↑</span>
+            </div>
+            <label>T1 front-right <output></output><input type="range" min="0" max="100" value="100" data-thr="0"></label>
+            <label>T2 front-left <output></output><input type="range" min="0" max="100" value="100" data-thr="1"></label>
+            <label>T3 rear-right <output></output><input type="range" min="0" max="100" value="100" data-thr="2"></label>
+            <label>T4 rear-left <output></output><input type="range" min="0" max="100" value="100" data-thr="3"></label>
+            <label>Water current <output></output><input type="range" min="0" max="30" value="10" data-current></label>
+            <p class="demo-note">A textbook model of the four horizontal thrusters of a BlueROV2-type vehicle and a PID controller. It shows the idea behind health-aware allocation. It is not my research controller.</p>
+        </div>
+    </div>
+</section>
 
 <section id="experience">
     <div class="section-header reveal">
@@ -568,12 +608,11 @@
     <div class="resume-section">
         <div class="resume-info">
             <h3><i class="fas fa-file-alt" style="color:var(--sea);margin-right:.5rem"></i> Download My Resume</h3>
-            <p>View or download my CV with experience, publications and technical skills.</p>
+            <p>Two pages, Europass format: education, publications, research projects and skills.</p>
         </div>
         <div class="resume-buttons">
-            <a href="Bayisa_Ligaba_CV.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-eye"></i> View CV</a>
-            <a href="Bayisa_Ligaba_CV.pdf" download class="btn btn-secondary"><i class="fas fa-download"></i> Download</a>
-            <a href="Bayisa_Ligaba_CV_Detail.pdf" target="_blank" class="btn btn-secondary"><i class="fas fa-file-lines"></i> Detailed CV</a>
+            <a href="Bayisa_Ligaba_Janka_CV_Europass.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-eye"></i> View CV</a>
+            <a href="Bayisa_Ligaba_Janka_CV_Europass.pdf" download class="btn btn-secondary"><i class="fas fa-download"></i> Download PDF</a>
         </div>
     </div>
 </section>
@@ -660,6 +699,9 @@
 </section>
 
 <footer><p>&copy; 2026 Bayisa Ligaba Janka. All rights reserved. | Izmir, Turkey</p></footer>
+<script src="assets/demo/sim.js"></script>
+<script src="assets/demo/demo.js"></script>
 <script src="script.js"></script>
+<script src="assets/agent/chat.js"></script>
 </body>
 </html>

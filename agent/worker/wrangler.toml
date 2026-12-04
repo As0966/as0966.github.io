@@ -1,0 +1,6 @@
+name = "ask-bayisa"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# The API key is NOT stored here. Add it once with:
+#   npx wrangler secret put ANTHROPIC_API_KEY
