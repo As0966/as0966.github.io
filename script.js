@@ -96,3 +96,10 @@ window.addEventListener('scroll', () => {
         }
     });
 });
+
+// Cite buttons
+document.querySelectorAll('.cite-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.getElementById(btn.dataset.cite)?.classList.toggle('open');
+    });
+});

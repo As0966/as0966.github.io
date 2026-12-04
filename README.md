@@ -23,24 +23,26 @@ Previously worked as a Telecoms Infrastructure Engineer at **Huawei Technologies
 
 | Project | Status |
 |---------|--------|
-| Sonar-Assisted Semi-Autonomous Adaptive Backstepping Control with Haptic Teleoperation for AUVs | 🔄 Ongoing |
-| Haptic-Sonar Guided Adaptive Fault-Tolerant Nonlinear Control for AUVs (HASTEN-AUV) | 🔄 Ongoing |
-| Adaptive Parameter Identification & Robust Path Tracking in a 3-DOF Haptic Manipulator | ✅ Completed |
-| Mathematical Modeling & Controller Design for a BlueROV2-Inspired 4-DOF Underwater Vehicle | ✅ Completed |
+| [Adaptive Parameter Identification & Robust Path Tracking in a 3-DOF Haptic Manipulator](https://doi.org/10.36306/konjes.1893056) | ✅ Published, Konya J. Eng. Sci. 14(4), 2026 |
+| [AHAP: Adaptive Health-Aware Prescribed-Performance Control of a UUV](https://github.com/As0966/AHAP-UUV) | 📝 Submitted to ECC 2027 |
+| HASTEN: Neural Adaptive Backstepping for Fault-Tolerant AUV Control (MSc thesis) | 🔄 Ongoing |
+| CHSS-Swarm: Two-Vehicle Underwater Inspection (team lead) | 🔄 Ongoing |
+| [AUV School: open code for the DepthLoop course](https://github.com/As0966/auv-school) | 🔄 v0.1 |
+| [Mathematical Modeling & Controller Design for a BlueROV2-Inspired 4-DOF Underwater Vehicle](https://github.com/As0966/bluerov2_control_project) | ✅ Completed |
 
 ## 🛠️ Tech Stack
 
 **Portfolio built with:** HTML5, CSS3, JavaScript (Vanilla)
 
-**Engineering tools:** MATLAB/Simulink · ROS · Gazebo · C/C++ · Python
+**Engineering tools:** MATLAB/Simulink · ROS 2 · Gazebo · C++17 · Python · Docker
 
 ## 📫 Contact
 
 - 📧 Email: [bayisaligaba965@gmail.com](mailto:bayisaligaba965@gmail.com)
-- 🔗 LinkedIn: [bayisa-ligaba-freelancer](https://www.linkedin.com/in/bayisa-ligaba)
+- 🔗 LinkedIn: [bayisa-ligaba](https://www.linkedin.com/in/bayisa-ligaba)
 - 🆔 ORCID: [0009-0009-0510-0944](https://orcid.org/0009-0009-0510-0944)
 - 💻 GitHub: [As0966](https://github.com/As0966)
 
 ## 📄 License
 
-© 2025 Bayisa Ligaba Janka. All rights reserved.
+© 2026 Bayisa Ligaba Janka. All rights reserved.

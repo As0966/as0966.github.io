@@ -286,3 +286,40 @@ section{padding:3.5rem 1.5rem}.section-header h2{font-size:1.6rem}
 .pub-metrics{grid-template-columns:repeat(2,1fr)}
 .pub-graphs{grid-template-columns:1fr}
 }
+
+/* PUBLICATIONS LIST */
+.pub-list{display:flex;flex-direction:column;gap:1rem;max-width:1200px;margin:0 auto}
+.pub-entry{background:var(--dark-3);border:1px solid var(--border);border-left:3px solid var(--p);border-radius:12px;padding:1.25rem 1.5rem}
+.pub-entry h3{font-size:1rem;font-weight:700;color:#fff;line-height:1.45;margin:.35rem 0}
+.pub-entry-tag{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-family:'JetBrains Mono',monospace;display:inline-flex;gap:.35rem;align-items:center}
+.pub-entry-tag.published{color:var(--emerald)}.pub-entry-tag.review{color:#fbbf24}
+.pub-entry-authors{font-size:.85rem;color:var(--text-m)}.pub-entry-authors strong{color:var(--text)}
+.pub-entry-venue{font-size:.82rem;color:var(--text-d);margin-bottom:.6rem}
+.pub-entry-links{display:flex;flex-wrap:wrap;gap:.5rem}
+.pub-entry-links a,.cite-btn{font-size:.75rem;font-weight:600;color:var(--p);text-decoration:none;border:1px solid rgba(96,165,250,.2);border-radius:6px;padding:.3rem .7rem;display:inline-flex;align-items:center;gap:.35rem;background:transparent;cursor:pointer;font-family:inherit;transition:all .3s}
+.pub-entry-links a:hover,.cite-btn:hover{border-color:var(--p);background:rgba(96,165,250,.08)}
+.cite-box{display:none;margin-top:.75rem;background:var(--dark-2);border:1px solid var(--border);border-radius:8px;padding:.85rem 1rem;font-size:.72rem;color:var(--text-m);font-family:'JetBrains Mono',monospace;white-space:pre;overflow-x:auto}
+.cite-box.open{display:block}
+.doi-link{color:var(--p);text-decoration:none}
+
+/* AHAP CARD */
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.ahap-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:1.5rem;padding:1.25rem 1.5rem;border-bottom:1px solid var(--border);align-items:start}
+.ahap-video video{width:100%;display:block;max-height:none;object-fit:contain;background:#000}
+.stage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;padding:0 1.5rem 1rem}
+.stage-card{border:1px solid var(--border);border-top:3px solid var(--p);border-radius:10px;padding:1rem;background:var(--dark-2);display:flex;flex-direction:column}
+.stage-card.stage-2{border-top-color:var(--emerald)}.stage-card.stage-3{border-top-color:#a78bfa}
+.stage-num{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-d);font-family:'JetBrains Mono',monospace}
+.stage-card h4{color:#fff;font-size:.9rem;margin:.2rem 0 .45rem}
+.stage-card p{color:var(--text-m);font-size:.8rem;line-height:1.65;flex:1}
+.stage-status{margin-top:.7rem;font-size:.7rem;font-weight:600;font-family:'JetBrains Mono',monospace;display:inline-flex;gap:.35rem;align-items:center}
+.stage-status.done{color:var(--emerald)}.stage-status.review{color:#fbbf24}.stage-status.progress{color:#a78bfa}
+.roadmap{display:flex;align-items:center;gap:.5rem;padding:.25rem 1.5rem 1.25rem}
+.roadmap-step{text-align:center;font-size:.75rem;font-weight:600;color:var(--text-d);line-height:1.4}
+.roadmap-step i{font-size:1rem;display:block;margin-bottom:.25rem}
+.roadmap-step small{font-weight:400;font-size:.68rem}
+.roadmap-step.done{color:var(--emerald)}.roadmap-step.next{color:#fbbf24}
+.roadmap-line{flex:1;height:1px;background:var(--dark-5)}
+.footer-note{font-size:.75rem;color:var(--text-d);display:inline-flex;align-items:center;gap:.35rem;margin-left:1rem}
+.project-card:not(.project-card--publication) .footer-note{margin-left:0}
+@media(max-width:900px){.ahap-hero,.stage-grid{grid-template-columns:1fr}.pub-hero{grid-template-columns:1fr}.pub-metrics{grid-template-columns:repeat(2,1fr)}.pub-graphs,.pub-videos{grid-template-columns:1fr}}
