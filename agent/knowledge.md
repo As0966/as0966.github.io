@@ -3,45 +3,57 @@
 Only the facts in this file may be used. Anything not written here is unknown.
 
 ## Summary
-- Robotics control engineer. Works on adaptive and fault-tolerant control for underwater vehicles, manipulators and haptic systems, from the stability proof to ROS 2 code.
-- MSc researcher in Electrical and Electronics Engineering (Robot Control) at İzmir Katip Çelebi University, İzmir, Türkiye, since October 2024. Advisor: Assoc. Prof. Kamil Çetin.
-- Looking for a PhD position or a robotics R&D role in robot control, autonomy or marine robotics. For availability and start dates, contact him by email.
-- Languages: English (C1–C2), Turkish (C1), Oromo and Amharic (native).
+- Robot Control Engineer · Underwater Robotics.
+- MSc researcher in Robot Control at İzmir Katip Çelebi University, İzmir, Türkiye (October 2024 – expected June 2027, GPA 3.93/4.00). Advisor: Assoc. Prof. Kamil Çetin.
+- Works on adaptive and fault-tolerant control of underwater vehicles, from Lyapunov-based design to tests on real hardware. Has also worked on haptic manipulators and an underwater intervention arm, and leads the control work of a student underwater-robotics team.
+- Open to PhD positions and robotics R&D roles from mid-2027. For details, contact him by email.
+
+## Research interests
+- Nonlinear adaptive and fault-tolerant control of marine robots
+- Robust tracking under thruster faults and model uncertainty
+- Learning-augmented adaptive control with stability guarantees
+- Validation on real vehicles: from simulation to water tests
 
 ## Publications
-1. B. L. Janka and K. Çetin, "Adaptive Parameter Identification and Robust Path Tracking in a 3-DOF Haptic Manipulator: A Comparative Analysis Under Harmonic Perturbations," Konya Journal of Engineering Sciences, vol. 14, no. 4, pp. 2638–2660, published 3 December 2026. DOI 10.36306/konjes.1893056. Code and data: github.com/As0966/ADAPTIVE-PARAMETER-IDENTIFICATION-AND-ROBUST-PATH-TRACKING-IN-A-3-DOF-HAPTIC-MANIPULATOR
-   - A Desired Compensation Adaptive Law (DCAL) controller for a 3-DOF Touch haptic device under a 2 Hz harmonic disturbance, compared with PID and sliding-mode control.
-   - DCAL results: total RMS tracking error 0.0044 rad, ITAE 5.007, RMS torque 0.0609 Nm; total RMS error 42% lower than PID and 24% lower than sliding mode. It estimates 10 grouped parameters online from zero.
-2. B. L. Janka, D. Danacı and K. Çetin, "Adaptive Health-Aware Prescribed-Performance Control of an Unmanned Underwater Vehicle," submitted to the European Control Conference (ECC 2027). Under review. Video and data: github.com/As0966/AHAP-UUV
-   - Keeps the tracking error of a six-thruster BlueROV2 inside a prescribed, shrinking envelope (a barrier Lyapunov function) while thrusters degrade and the tether snags; learns drag online; redistributes thrust by thruster health.
-   - Public demo case: thruster T3 drops to 10% at 60 s and a 30 N tether snag hits at 100 s. The largest error stays at 78–82% of the envelope, against 88–93% for an equally informed adaptive-backstepping baseline. Runs as a ROS 2 Humble node with Gazebo.
+Journal
+1. B. L. Janka, K. Çetin, "Adaptive Parameter Identification and Robust Path Tracking in a 3-DOF Haptic Manipulator: A Comparative Analysis Under Harmonic Perturbations," Konya Journal of Engineering Sciences, vol. 14, no. 4, pp. 2638–2660, 2026. DOI 10.36306/konjes.1893056. Code and data: github.com/As0966/ADAPTIVE-PARAMETER-IDENTIFICATION-AND-ROBUST-PATH-TRACKING-IN-A-3-DOF-HAPTIC-MANIPULATOR
+   - Adaptive identification and control of a 3-DOF Touch haptic device: tracking RMSE 0.0044 rad, 42% lower than PID.
 
-## Research projects
-- AHAP (main research line). Stage 1 is the ECC 2027 controller above. Stage 2 adds a safety layer and autonomous pipe inspection without a DVL. Stage 3 adds a haptic pilot mode with a Touch stylus and a small robot arm. Status: simulation complete; bench test on a real BlueROV2 next, then pool tests. Details of Stages 2 and 3 are unpublished and will be shared on publication.
-- HASTEN (MSc thesis, in progress): neural adaptive backstepping with barrier Lyapunov functions for fault-tolerant AUV control, benchmarked in ROS 2 and Gazebo across 11 fault and controller scenarios. Results will be shared with the thesis.
-- CHSS-Swarm (team project, in progress): two BlueROV2 vehicles inspect confined underwater structures together. Bayisa leads the control and thrust-allocation work and coordinates six undergraduate students. Private repository.
-- BlueROV2 controller benchmark (completed, open source): a 4-DOF BlueROV2-type model with Fossen dynamics; 7 controllers (backstepping, feedback linearisation, adaptive neural, adaptive backstepping, MRAC, state observer, state feedback) on circle, figure-eight and 3D spline paths in ROS 2 and Gazebo Harmonic. github.com/As0966/bluerov2_control_project
-- AUV School (open source, v0.1): Python 6-DOF simulator, BlueROV2 Heavy model and scorecard behind DepthLoop: The AUV School, a free video course on underwater robotics. github.com/As0966/auv-school
+Under review
+2. B. L. Janka, D. Danacı, K. Çetin, "Adaptive Health-Aware Prescribed-Performance Control of an Unmanned Underwater Vehicle," submitted to the European Control Conference (ECC 2027).
+3. Ö. F. Ünal, B. L. Janka, K. Çetin, "Custom Design and Underwater Testing of a Monolithic Unmanned Underwater Vehicle with Software and Hardware Subsystems," submitted to the International Journal of 3D Printing Technologies and Digital Industry.
+
+## Projects
+- AHAP: fault-tolerant control of a six-thruster BlueROV2. Health-aware adaptive control with prescribed performance. Stage 1 submitted to ECC 2027; later stages will be shared after publication. No results are public yet.
+- Haptic manipulator: adaptive identification and control (published; see paper 1).
+- Nonlinear controller benchmark: seven nonlinear controllers compared on a BlueROV2-inspired 4-DOF model in Gazebo; best tracking RMSE 0.0278 m (feedback linearisation). github.com/As0966/bluerov2_control_project
+- Custom monolithic UUV: design, software and hardware subsystems, and underwater tests (paper under review; see paper 3).
+- MSc thesis: neural adaptive backstepping for fault-tolerant AUV control (in progress). Results will be shared after publication.
+- CHSS-Swarm: two-vehicle underwater inspection; Bayisa is team lead for control (in progress, private).
+- DepthLoop: The AUV School: a free underwater-robotics course he founded, with YouTube lessons (youtube.com/@DepthLoopAUV) and open-source MIT code (github.com/As0966/auv-school), built on published vehicle data.
 
 ## Experience
-- Graduate researcher, İzmir Katip Çelebi University, October 2024 – present.
-- Telecoms Infrastructure Engineer, Huawei Technologies, Addis Ababa, November 2023 – November 2024: data-centre design and deployment, server and storage configuration, low-level design documents, integration and acceptance testing.
-- Electrical Engineer (intern), East African Bottling Share Company, Addis Ababa, March – June 2022: workflow analysis, machine maintenance, an oil-skimmer system for wastewater treatment.
+- Graduate Researcher, İzmir Katip Çelebi University, October 2024 – present: AHAP control of a six-thruster BlueROV2 (first stage submitted to ECC 2027); design and underwater testing of a custom monolithic UUV (paper under review); leads control work for a student underwater-robotics team and mentors six undergraduates.
+- Telecoms Infrastructure Engineer, Huawei Technologies, Addis Ababa, November 2023 – November 2024: data-centre design, server and storage configuration, documentation and maintenance.
+- Electrical Engineering Intern, East African Bottling, Addis Ababa, March – June 2022: industrial workflow analysis, machine maintenance, and an oil-skimmer system for wastewater treatment.
 
 ## Education
-- MSc Electrical and Electronics Engineering (Robot Control), İzmir Katip Çelebi University, 2024 – present.
-- BSc Electrical and Computer Engineering, Addis Ababa University, 2019 – 2023, GPA 3.88 / 4.00. Thesis: a foldable, portable solar-powered device charger.
-- Certifications: HCIA Storage V5.0 (Huawei, 2023); ALX Virtual Assistant Programme (2022).
+- MSc Electrical & Electronics Engineering (Robot Control), İzmir Katip Çelebi University, October 2024 – expected June 2027, GPA 3.93/4.00.
+- BSc Electrical & Computer Engineering, Addis Ababa University, graduated July 2023, GPA 3.88/4.00. Thesis: solar-powered device charger.
+- Certification: HCIA-Storage V5.0, Huawei (June 2023).
 
 ## Skills
-- Control: Lyapunov-based nonlinear and adaptive control, backstepping, barrier Lyapunov functions, prescribed performance, fault-tolerant thrust allocation, sliding mode, PID, MATLAB/Simulink.
-- Robotics software: ROS 2 Humble, Gazebo Harmonic, C++17, Python, Linux, Docker, Git.
-- Hardware: BlueROV2 with T200 thrusters, Pixhawk with ArduSub and MAVLink, Jetson Orin Nano, Ping2 sonar, Bar30 depth sensor, 3D Systems Touch haptic device.
+- Control & robotics: nonlinear, adaptive, backstepping, prescribed-performance and fault-tolerant control; Lyapunov analysis; system identification; thrust allocation.
+- Software: C++17, Python, MATLAB/Simulink, ROS 2, Gazebo, Docker, Git, LaTeX.
+- Hardware: BlueROV2, Pixhawk/ArduSub, Jetson Orin Nano, Ping2 sonar, Touch haptic device.
+
+## Languages
+- Oromo and Amharic: native. Turkish: C1 (TÖMER certificate). English: professional working proficiency (TOEFL iBT planned, March 2027).
 
 ## Contact
 - Email: bayisaligaba965@gmail.com
 - LinkedIn: linkedin.com/in/bayisa-ligaba
 - ORCID: 0009-0009-0510-0944
 - GitHub: github.com/As0966
-- CV: as0966.github.io/Bayisa_Ligaba_Janka_CV_Europass.pdf
-- References: Assoc. Prof. Kamil Çetin (İzmir Katip Çelebi University) and Alula Mebratu, MSc (Addis Ababa University).
+- CV: as0966.github.io/Bayisa_Ligaba_Janka_CV_PhD.pdf
+- References: Assoc. Prof. Kamil Çetin (İzmir Katip Çelebi University, MSc advisor) and Alula Mebratu, MSc (Lecturer, Addis Ababa University).

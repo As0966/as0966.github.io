@@ -1,8 +1,6 @@
 # 🌊 Bayisa Ligaba Janka — Portfolio
 
-Personal portfolio website showcasing my work as an **Electrical Engineer** and **Robotics Researcher** specializing in autonomous underwater vehicle (AUV) control systems.
-
-> *"Engineering Intelligence Beneath the Surface — From Circuits to Autonomous Depths"*
+Personal portfolio of **Bayisa Ligaba Janka**, Robot Control Engineer · Underwater Robotics.
 
 ## 🔗 Live Site
 
@@ -10,30 +8,24 @@ Personal portfolio website showcasing my work as an **Electrical Engineer** and 
 
 ## 🧑‍🔬 About Me
 
-MSc candidate in Robot Control at Izmir Katip Celebi University, Turkey. My research focuses on:
-
-- **Adaptive Backstepping Control** for underwater vehicles
-- **Haptic Teleoperation** systems
-- **Fault-Tolerant Nonlinear Control** architectures
-- **Sonar-Assisted Autonomous Navigation**
-
-Previously worked as a Telecoms Infrastructure Engineer at **Huawei Technologies** and Electrical Engineer at **East African Bottling**.
+MSc researcher in Robot Control at İzmir Katip Çelebi University (GPA 3.93/4.00, expected Jun 2027), working on adaptive and fault-tolerant control of underwater vehicles, from Lyapunov-based design to tests on real hardware. Open to PhD positions and robotics R&D roles from mid-2027.
 
 ## 🔬 Research Projects
 
 | Project | Status |
 |---------|--------|
 | [Adaptive Parameter Identification & Robust Path Tracking in a 3-DOF Haptic Manipulator](https://doi.org/10.36306/konjes.1893056) | ✅ Published, Konya J. Eng. Sci. 14(4), 2026 |
-| [AHAP: Adaptive Health-Aware Prescribed-Performance Control of a UUV](https://github.com/As0966/AHAP-UUV) | 📝 Submitted to ECC 2027 |
-| HASTEN: Neural Adaptive Backstepping for Fault-Tolerant AUV Control (MSc thesis) | 🔄 Ongoing |
-| CHSS-Swarm: Two-Vehicle Underwater Inspection (team lead) | 🔄 Ongoing |
-| [AUV School: open code for the DepthLoop course](https://github.com/As0966/auv-school) | 🔄 v0.1 |
-| [Mathematical Modeling & Controller Design for a BlueROV2-Inspired 4-DOF Underwater Vehicle](https://github.com/As0966/bluerov2_control_project) | ✅ Completed |
+| AHAP: Adaptive Health-Aware Prescribed-Performance Control of a UUV | 📝 Under review, ECC 2027 |
+| Custom Design and Underwater Testing of a Monolithic UUV | 📝 Under review, Int. J. 3D Printing Technologies and Digital Industry |
+| [Nonlinear controller benchmark on a BlueROV2-inspired 4-DOF model](https://github.com/As0966/bluerov2_control_project) | ✅ Completed |
+| MSc thesis: neural adaptive backstepping for fault-tolerant AUV control | 🔄 In progress |
+| CHSS-Swarm: two-vehicle underwater inspection (team lead) | 🔄 In progress |
+| [DepthLoop: The AUV School](https://github.com/As0966/auv-school) ([YouTube](https://www.youtube.com/@DepthLoopAUV)) | 🔄 Ongoing |
 
 ## ✨ On the site
 
 - **Ask about Bayisa:** a chat assistant (`assets/agent/chat.js`). It answers from `agent/knowledge.md`; to switch on the AI version, follow [`agent/SETUP.md`](agent/SETUP.md).
-- **CV:** [`Bayisa_Ligaba_Janka_CV_Europass.pdf`](Bayisa_Ligaba_Janka_CV_Europass.pdf)
+- **CV:** [`Bayisa_Ligaba_Janka_CV_PhD.pdf`](Bayisa_Ligaba_Janka_CV_PhD.pdf)
 
 ## 🛠️ Tech Stack
 
